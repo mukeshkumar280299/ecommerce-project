@@ -15,7 +15,7 @@
     "image": "images/products/intermediate-composite-basketball.jpg",
     "name": "Intermediate Size Basketball",
     "rating": {
-      "stars": 4,
+      "stars": 3.5,
       "count": 127
     },
     "priceCents": 2095,
@@ -26,7 +26,7 @@
     "image": "images/products/adults-plain-cotton-tshirt-2-pack-teal.jpg",
     "name": "Adults Plain Cotton T-Shirt - 2 Pack",
     "rating": {
-      "stars": 4.5,
+      "stars": 2.5,
       "count": 56
     },
     "priceCents": 799,
@@ -48,7 +48,7 @@
     "image": "images/products/elegant-white-dinner-plate-set.jpg",
     "name": "2 Piece White Dinner Plate Set",
     "rating": {
-      "stars": 4,
+      "stars": 1.5,
       "count": 37
     },
     "priceCents": 2067,
@@ -125,7 +125,7 @@
     "image": "images/products/round-sunglasses-gold.jpg",
     "name": "Round Sunglasses",
     "rating": {
-      "stars": 4.5,
+      "stars": 3.5,
       "count": 30
     },
     "priceCents": 3560,
@@ -136,7 +136,7 @@
     "image": "images/products/blackout-curtain-set-beige.jpg",
     "name": "Blackout Curtains Set - Beige",
     "rating": {
-      "stars": 4.5,
+      "stars": 1,
       "count": 232
     },
     "priceCents": 4599,
@@ -180,7 +180,7 @@
     "image": "images/products/straw-sunhat.jpg",
     "name": "Straw Wide Brim Sun Hat",
     "rating": {
-      "stars": 4,
+      "stars": 3.5,
       "count": 215
     },
     "priceCents": 2200,
@@ -202,7 +202,7 @@
     "image": "images/products/men-stretch-wool-sweater-black.jpg",
     "name": "Men's Wool Sweater - Black",
     "rating": {
-      "stars": 4.5,
+      "stars": 1.5,
       "count": 2465
     },
     "priceCents": 3374,
@@ -213,7 +213,7 @@
     "image": "images/products/bathroom-mat.jpg",
     "name": "Bathroom Bath Mat 16 x 32 Inch - Grey",
     "rating": {
-      "stars": 4.5,
+      "stars": 1.5,
       "count": 119
     },
     "priceCents": 1850,
