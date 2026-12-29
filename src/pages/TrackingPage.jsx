@@ -24,7 +24,7 @@ export function TrackingPage() {
             </div>
 
             <div className="right-section">
-                <a className="orders-link header-link" href="orders.html">
+                <a className="orders-link header-link" href="/orders">
 
                 <span className="orders-text">Orders</span>
                 </a>
@@ -39,7 +39,7 @@ export function TrackingPage() {
 
             <div className="tracking-page">
             <div className="order-tracking">
-                <a className="back-to-orders-link link-primary" href="orders.html">
+                <a className="back-to-orders-link link-primary" href="/orders">
                 View all orders
                 </a>
 
