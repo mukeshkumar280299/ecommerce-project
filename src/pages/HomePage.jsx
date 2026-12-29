@@ -1,6 +1,7 @@
 import {Header} from '../component/Header';
 import './HomePage.css';
 import checkMark from '../assets/images/icons/checkmark.png';
+import { Footer } from '../component/Footer';
 
 export function HomePage() {
     return (
@@ -160,6 +161,8 @@ export function HomePage() {
                 </div>
             </div>
             </div>
+
+            <Footer />
         </>
     );
 }

@@ -1,0 +1,35 @@
+.not-found {
+  text-align: center;
+  padding: 80px 20px;
+  font-family: Arial, sans-serif;
+  color: #111827;
+}
+
+.not-found h1 {
+  font-size: 64px;
+  margin: 0;
+  color: #0a6e38; /* Shoply green from your screenshot */
+}
+
+.not-found h2 {
+  font-size: 24px;
+  margin: 10px 0;
+}
+
+.not-found p {
+  color: #4b5563;
+  margin-bottom: 24px;
+}
+
+.home-btn {
+  display: inline-block;
+  background-color: #0a6e38;
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+}
+
+.home-btn:hover {
+  background-color: #07552b;
+}

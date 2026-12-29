@@ -1,6 +1,7 @@
 import './OrdersPage.css';
 import {Header} from '../component/Header';
 import buyAgainIcon from '../assets/images/icons/buy-again.png';
+import { Footer } from '../component/Footer';
 
 export function OrdersPage() {
     return (
@@ -144,6 +145,8 @@ export function OrdersPage() {
                     </div>
                 </div>
             </div>
+
+            <Footer />
         </>
     );
 }
