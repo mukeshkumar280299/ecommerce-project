@@ -10,8 +10,8 @@ export function HomePage() {
     useEffect(() => {
         axios.get('http://localhost:3000/api/products').then((response) => {
             setProducts(response.data);
-        })
-    });
+        });
+    }, []);
     return (
         <>
             <link rel="icon" type="image/svg+xml" href="/images/home-favicon.png" />
