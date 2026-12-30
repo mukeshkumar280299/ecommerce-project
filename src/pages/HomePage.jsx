@@ -3,10 +3,10 @@ import { Header } from '../component/Header';
 import './HomePage.css';
 import checkMark from '../assets/images/icons/checkmark.png';
 import { Footer } from '../component/Footer';
-import products  from '../support/backend/products';
+import products from '../support/backend/products';
 
 export function HomePage() {
-    axios.get('http://localhost:3000/api/products').then((response)=>{
+    axios.get('http://localhost:3000/api/products').then((response) => {
         console.log(response.data);
     })
     return (
