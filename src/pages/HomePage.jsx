@@ -1,3 +1,4 @@
+import axios from 'axios';
 import { Header } from '../component/Header';
 import './HomePage.css';
 import checkMark from '../assets/images/icons/checkmark.png';
@@ -5,11 +6,9 @@ import { Footer } from '../component/Footer';
 import products  from '../support/backend/products';
 
 export function HomePage() {
-    fetch('http://localhost:3000/api/products').then((response)=>{
-        return response.json();
-    }).then((data)=>{
-        console.log(data);
-    });
+    axios.get('http://localhost:3000/api/products').then((response)=>{
+        console.log(response.data);
+    })
     return (
         <>
             <link rel="icon" type="image/svg+xml" href="/images/home-favicon.png" />
