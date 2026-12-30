@@ -4,6 +4,7 @@ import { Header } from '../component/Header';
 import './HomePage.css';
 import checkMark from '../assets/images/icons/checkmark.png';
 import { Footer } from '../component/Footer';
+import { formatCents } from '../utils/money';
 
 export function HomePage({cart}) {
     const [products, setProducts] = useState([]);
@@ -43,7 +44,7 @@ export function HomePage({cart}) {
                                 </div>
 
                                 <div className="product-price">
-                                    ${(product.priceCents / 100).toFixed(2)}
+                                    {formatCents(product.priceCents)}
                                 </div>
 
                                 <div className="product-quantity-container">
