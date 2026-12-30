@@ -3,12 +3,12 @@ import {Header} from '../component/Header';
 import buyAgainIcon from '../assets/images/icons/buy-again.png';
 import { Footer } from '../component/Footer';
 
-export function OrdersPage() {
+export function OrdersPage({cart}) {
     return (
         <>
             <link rel="icon" type="image/svg+xml" href="/images/orders-favicon.png" />
             <title>Orders</title> 
-            <Header />
+            <Header cart = {cart} />
 
             <div className="orders-page">
                 <div className="page-title">Your Orders</div>
