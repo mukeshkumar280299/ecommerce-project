@@ -4,12 +4,10 @@ import logoWhite from '../assets/images/logo-white.png';
 import mobileLogoWhite from '../assets/images/mobile-logo-white.png';
 import searchIcon from '../assets/images/icons/search-icon.png';
 import cartIcon from '../assets/images/icons/cart-icon.png';
+import { totalQuantiy } from '../utils/generic-method';
 
 export function Header({cart}) {
-    let totalQuantity = 0;
-    cart.forEach((cartItem) => {
-        totalQuantity += cartItem.quantity;
-    });
+    let totalQuantity = totalQuantiy(cart);
     return (
         <>
             <div className="header">
