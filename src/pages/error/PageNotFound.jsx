@@ -1,7 +1,7 @@
 import {Link} from 'react-router';
-import {Header} from '../component/Header';
+import {Header} from '../../component/Header';
 import './PageNotFound.css';
-import { Footer } from '../component/Footer';
+import { Footer } from '../../component/Footer';
 
 export function PageNotFound() {
     return (
