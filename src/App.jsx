@@ -1,5 +1,5 @@
 import axios from 'axios';
-import {useState, useEffect} from 'react';
+import { useState, useEffect } from 'react';
 import { HomePage } from './pages/home/HomePage';
 import './App.css';
 import { Routes, Route } from 'react-router';
@@ -11,16 +11,18 @@ import { PageNotFound } from './pages/error/PageNotFound';
 function App() {
   const [cart, setCart] = useState([]);
   useEffect(() => {
-    axios.get('/api/cart-items?expand=product').then((response) => {
+    const getCartList = async () => {
+      const response = await axios.get('/api/cart-items?expand=product');
       setCart(response.data);
-    });
+    }
+    getCartList();
   }, []);
 
   return (
     <Routes>
-      <Route index element={<HomePage cart = {cart} />} />
-      <Route path='/checkout' element={<CheckoutPage cart = {cart} />} />
-      <Route path='/orders' element={<OrdersPage cart = {cart} />} />
+      <Route index element={<HomePage cart={cart} />} />
+      <Route path='/checkout' element={<CheckoutPage cart={cart} />} />
+      <Route path='/orders' element={<OrdersPage cart={cart} />} />
       <Route path='/tracking' element={<TrackingPage />} />
       <Route path='*' element={<PageNotFound />} />
     </Routes>
