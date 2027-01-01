@@ -49,7 +49,7 @@ export function TrackingPage({ cart }) {
                         Quantity: {trackProduct.quantity}
                     </div>
 
-                    <img className="product-image" src={`${trackProduct.product.image}`} />
+                    <img className="product-image" src={trackProduct.product.image} />
 
                     <div className="progress-labels-container">
                         <div className="progress-label">
